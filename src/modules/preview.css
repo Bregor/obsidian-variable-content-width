@@ -45,6 +45,8 @@
     div.callout {
       max-width: calc(100cqi / var(--vcw-set-callout-scale));
       margin-inline: 0 !important;
+      container-name: callout;
+      container-type: inline-size;
     }
   }
 
