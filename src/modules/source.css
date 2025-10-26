@@ -29,11 +29,17 @@
       padding-inline: 0 !important;
       max-width: var(--table-max-width);
       margin-inline: auto;
-    }
-    .table-wrapper > .table-editor {
-      max-width: var(--table-max-width);
-      width: var(--table-width);
-      margin-inline: 0 !important;
+      & > table.table-editor {
+        max-width: var(--table-max-width);
+        width: var(--table-width);
+        margin-inline: 0 !important;
+        & > thead > tr > th > .table-cell-wrapper {
+          overflow-wrap: var(--vcw-set-table-head-overflow-wrap);
+        }
+        & > tbody > tr > td > .table-cell-wrapper {
+          overflow-wrap: var(--vcw-set-table-body-overflow-wrap);
+        }
+      }
     }
   }
 
