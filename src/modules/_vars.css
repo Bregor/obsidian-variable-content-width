@@ -16,6 +16,9 @@
   --vcw-set-callout-scale: 1.2; /* Callouts narrower than body text */
   --vcw-set-padding-scale: 1; /* Multiplier for padding in wide mode */
   --vcw-set-table-scale: 1; /* Multiplier for table width in wide mode */
+
+  --vcw-set-table-head-overflow-wrap: break-word; /* Overflow wrap style for table head cells */
+  --vcw-set-table-body-overflow-wrap: break-word; /* Overflow wrap style for table body cells */
 }
 
 /* -------------------------------
@@ -132,6 +135,28 @@ settings:
     min: 1
     max: 2
     step: 0.05
+
+  - id: vcw-set-table-body-overflow-wrap
+    title: Table body overflow wrap
+    description: "How long words wrap in table body cells. break-word: breaks words only if needed (recommended), normal: breaks only at spaces, anywhere: breaks at any character"
+    type: variable-select
+    scope: root
+    default: break-word
+    options:
+      - break-word
+      - normal
+      - anywhere
+
+  - id: vcw-set-table-head-overflow-wrap
+    title: Table head overflow wrap
+    description: "How long words wrap in table header cells. break-word: breaks words only if needed (recommended), normal: breaks only at spaces, anywhere: breaks at any character"
+    type: variable-select
+    scope: root
+    default: break-word
+    options:
+      - break-word
+      - normal
+      - anywhere
 
   - id: vcw-advanced-heading
     title: Advanced

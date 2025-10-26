@@ -15,19 +15,29 @@
   */
   @container preview-readable (min-width: 0) {
     div.el-table {
+      /* Table wrapper */
       margin-inline: var(--container-table-margin) !important;
       max-width: var(--container-table-max-width);
       min-width: var(--vcw-set-min-width);
       width: var(--container-table-width);
       padding-inline: 0 !important;
-    }
-    div.el-table > table {
-      margin-inline: var(--table-margin) !important;
-      max-width: var(--table-max-width);
-      min-width: var(--table-min-width);
-      table-layout: auto;
-      width: var(--table-width);
-      padding-inline: 0 !important;
+      & > table {
+        /* Table */
+        margin-inline: var(--table-margin) !important;
+        max-width: var(--table-max-width);
+        min-width: var(--table-min-width);
+        table-layout: auto;
+        width: var(--table-width);
+        padding-inline: 0 !important;
+        & > thead > tr > th {
+          /* Table header cells */
+          overflow-wrap: var(--vcw-set-table-head-overflow-wrap);
+        }
+        & > tbody > tr > td {
+          /* Table data cells */
+          overflow-wrap: var(--vcw-set-table-body-overflow-wrap);
+        }
+      }
     }
 
     div.el-h1 {
