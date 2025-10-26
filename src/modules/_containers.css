@@ -65,7 +65,7 @@
           --line-width: var(--file-line-width) !important;
           --max-width: var(--file-line-width) !important;
           --table-max-width: calc(
-            100cqi * var(--vcw-set-table-scale) -
+            100cqi / var(--vcw-set-table-scale) -
               var(--table-drag-handle-size) * 2
           );
           --table-width: var(--table-max-width);
