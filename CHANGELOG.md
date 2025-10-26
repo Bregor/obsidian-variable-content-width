@@ -5,6 +5,14 @@ All notable changes to the Variable Content Width snippet will be documented in 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.4] - 2025-10-26
+
+### Fixed
+- **Table Scale Calculation**: Fixed critical bug in source/editor mode where `--vcw-set-table-scale` used multiplication instead of division
+  - Tables now correctly narrow when scale value increases (e.g., scale of 1.2 produces 83% width instead of 120%)
+  - Calculation now consistent with other scale variables (h1, h2, h3, callout)
+  - Affects table width in source mode when "Readable Line Length" is enabled
+
 ## [0.2.3] - 2025-10-26
 
 ### Added
