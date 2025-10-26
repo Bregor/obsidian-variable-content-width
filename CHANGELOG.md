@@ -5,7 +5,26 @@ All notable changes to the Variable Content Width snippet will be documented in 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.2.2] - 2025-01-XX
+## [0.2.3] - 2025-10-26
+
+### Added
+- **Configurable Table Cell Text Wrapping**: New overflow-wrap controls for table cells
+  - Added `--vcw-set-table-head-overflow-wrap` CSS variable for table header cells
+  - Added `--vcw-set-table-body-overflow-wrap` CSS variable for table body cells
+  - Style Settings integration with dropdown options:
+    - `break-word` (default, recommended): Breaks words only when necessary to prevent overflow
+    - `normal`: Only breaks at spaces (standard behavior, may cause overflow)
+    - `anywhere`: Breaks at any character to prevent overflow
+  - Prevents horizontal overflow in tables with long URLs, code snippets, or compound words
+  - Applies to both preview mode and source/editor mode
+  - Especially useful in narrow panels and split-pane layouts
+
+### Changed
+- **CSS Refactoring**: Improved code maintainability with modern CSS nesting
+  - Refactored `preview.css` table selectors to use nested syntax
+  - Refactored `source.css` table editor selectors to use nested syntax
+
+## [0.2.2] - 2025-10-12
 
 ### Added
 - **Container Queries for Callouts**: Enable container queries for callout elements
